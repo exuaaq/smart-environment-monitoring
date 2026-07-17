@@ -1,0 +1,539 @@
+[
+    {
+        "id": "4a9c9cd6ac73276e",
+        "type": "tab",
+        "label": "Flow 1",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "17988d73e0bc1d71",
+        "type": "ui_tab",
+        "name": "Home",
+        "icon": "dashboard",
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "d8bdff5d4e9069a9",
+        "type": "ui_base",
+        "theme": {
+            "name": "theme-light",
+            "lightTheme": {
+                "default": "#0094CE",
+                "baseColor": "#0094CE",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": true,
+                "reset": false
+            },
+            "darkTheme": {
+                "default": "#097479",
+                "baseColor": "#097479",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": false
+            },
+            "customTheme": {
+                "name": "Untitled Theme 1",
+                "default": "#4B7930",
+                "baseColor": "#4B7930",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+            },
+            "themeState": {
+                "base-color": {
+                    "default": "#0094CE",
+                    "value": "#0094CE",
+                    "edited": false
+                },
+                "page-titlebar-backgroundColor": {
+                    "value": "#0094CE",
+                    "edited": false
+                },
+                "page-backgroundColor": {
+                    "value": "#fafafa",
+                    "edited": false
+                },
+                "page-sidebar-backgroundColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "group-textColor": {
+                    "value": "#1bbfff",
+                    "edited": false
+                },
+                "group-borderColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "group-backgroundColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "widget-textColor": {
+                    "value": "#111111",
+                    "edited": false
+                },
+                "widget-backgroundColor": {
+                    "value": "#0094ce",
+                    "edited": false
+                },
+                "widget-borderColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "base-font": {
+                    "value": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+                }
+            },
+            "angularTheme": {
+                "primary": "indigo",
+                "accents": "blue",
+                "warn": "red",
+                "background": "grey",
+                "palette": "light"
+            }
+        },
+        "site": {
+            "name": "Node-RED Dashboard",
+            "hideToolbar": "false",
+            "allowSwipe": "false",
+            "lockMenu": "false",
+            "allowTempTheme": "true",
+            "dateFormat": "DD/MM/YYYY",
+            "sizes": {
+                "sx": 48,
+                "sy": 48,
+                "gx": 6,
+                "gy": 6,
+                "cx": 6,
+                "cy": 6,
+                "px": 0,
+                "py": 0
+            }
+        }
+    },
+    {
+        "id": "73dc54002221446f",
+        "type": "ui_group",
+        "name": "Moj desbord",
+        "tab": "17988d73e0bc1d71",
+        "order": 1,
+        "disp": true,
+        "width": 6,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "c5383d460688fcfb",
+        "type": "mqtt-broker",
+        "name": "",
+        "broker": "broker.hivemq.com",
+        "port": 1883,
+        "clientid": "ESP32-wokwi",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": 4,
+        "keepalive": 60,
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "5e805cdab797b5e2",
+        "type": "mqtt-broker",
+        "name": "",
+        "broker": "broker.hivemq.com",
+        "port": 1883,
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": 4,
+        "keepalive": 60,
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "e28f7e3b7abc9226",
+        "type": "ui_gauge",
+        "z": "4a9c9cd6ac73276e",
+        "name": "",
+        "group": "73dc54002221446f",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "gtype": "gage",
+        "title": "Temperature Gauge",
+        "label": "°C",
+        "format": "{{value}}",
+        "min": "-40",
+        "max": "80",
+        "colors": [
+            "#00b500",
+            "#e6e600",
+            "#ca3838"
+        ],
+        "seg1": "",
+        "seg2": "",
+        "diff": false,
+        "className": "",
+        "x": 960,
+        "y": 1640,
+        "wires": []
+    },
+    {
+        "id": "c210d4e8c438a195",
+        "type": "ui_gauge",
+        "z": "4a9c9cd6ac73276e",
+        "name": "",
+        "group": "73dc54002221446f",
+        "order": 4,
+        "width": 0,
+        "height": 0,
+        "gtype": "gage",
+        "title": "Humidity Gauge",
+        "label": "%",
+        "format": "{{value}}",
+        "min": 0,
+        "max": "100",
+        "colors": [
+            "#00b500",
+            "#e6e600",
+            "#ca3838"
+        ],
+        "seg1": "",
+        "seg2": "",
+        "diff": false,
+        "className": "",
+        "x": 940,
+        "y": 1820,
+        "wires": []
+    },
+    {
+        "id": "ba4f3e61063977d6",
+        "type": "ui_chart",
+        "z": "4a9c9cd6ac73276e",
+        "name": "",
+        "group": "73dc54002221446f",
+        "order": 2,
+        "width": 0,
+        "height": 0,
+        "label": "Temperature Chart",
+        "chartType": "line",
+        "legend": "false",
+        "xformat": "HH:mm:ss",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": false,
+        "ymin": "",
+        "ymax": "",
+        "removeOlder": 1,
+        "removeOlderPoints": "",
+        "removeOlderUnit": "3600",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 950,
+        "y": 1740,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "dbc6acafac298149",
+        "type": "ui_chart",
+        "z": "4a9c9cd6ac73276e",
+        "name": "",
+        "group": "73dc54002221446f",
+        "order": 5,
+        "width": 0,
+        "height": 0,
+        "label": "Humidity Chart",
+        "chartType": "line",
+        "legend": "false",
+        "xformat": "HH:mm:ss",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": false,
+        "ymin": "",
+        "ymax": "",
+        "removeOlder": 1,
+        "removeOlderPoints": "",
+        "removeOlderUnit": "3600",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 940,
+        "y": 1900,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "635068802423198b",
+        "type": "ui_switch",
+        "z": "4a9c9cd6ac73276e",
+        "name": "",
+        "label": "LED",
+        "tooltip": "",
+        "group": "73dc54002221446f",
+        "order": 8,
+        "width": 0,
+        "height": 0,
+        "passthru": true,
+        "decouple": "false",
+        "topic": "topic",
+        "topicType": "msg",
+        "style": "",
+        "onvalue": "ON",
+        "onvalueType": "str",
+        "onicon": "",
+        "oncolor": "",
+        "offvalue": "OFF",
+        "offvalueType": "str",
+        "officon": "",
+        "offcolor": "",
+        "animate": false,
+        "className": "",
+        "x": 950,
+        "y": 2060,
+        "wires": [
+            [
+                "b78cc403a1b93746"
+            ]
+        ]
+    },
+    {
+        "id": "e0441b141e874917",
+        "type": "ui_slider",
+        "z": "4a9c9cd6ac73276e",
+        "name": "",
+        "label": "Servo",
+        "tooltip": "",
+        "group": "73dc54002221446f",
+        "order": 7,
+        "width": 0,
+        "height": 0,
+        "passthru": true,
+        "outs": "all",
+        "topic": "topic",
+        "topicType": "msg",
+        "min": 0,
+        "max": "180",
+        "step": 1,
+        "className": "",
+        "x": 950,
+        "y": 2000,
+        "wires": [
+            [
+                "7125d17dceebc689"
+            ]
+        ]
+    },
+    {
+        "id": "b78cc403a1b93746",
+        "type": "mqtt out",
+        "z": "4a9c9cd6ac73276e",
+        "name": "",
+        "topic": "lights",
+        "qos": "1",
+        "retain": "",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "5e805cdab797b5e2",
+        "x": 1130,
+        "y": 2060,
+        "wires": []
+    },
+    {
+        "id": "7125d17dceebc689",
+        "type": "mqtt out",
+        "z": "4a9c9cd6ac73276e",
+        "name": "",
+        "topic": "servo",
+        "qos": "1",
+        "retain": "",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "5e805cdab797b5e2",
+        "x": 1130,
+        "y": 2000,
+        "wires": []
+    },
+    {
+        "id": "a918a8fa2c97c461",
+        "type": "mqtt in",
+        "z": "4a9c9cd6ac73276e",
+        "name": "",
+        "topic": "tempdata",
+        "qos": "2",
+        "datatype": "auto-detect",
+        "broker": "5e805cdab797b5e2",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 500,
+        "y": 1780,
+        "wires": [
+            [
+                "91a86e39ec069180",
+                "73bf104fcf72e698",
+                "3ba9981a1af5d99d"
+            ]
+        ]
+    },
+    {
+        "id": "91a86e39ec069180",
+        "type": "function",
+        "z": "4a9c9cd6ac73276e",
+        "name": "Extract Temp",
+        "func": "var input = msg.payload;\n\ninput = input.trim();\n\nvar values = input.split(',');\n\nvalues = values.map(function (value){\n    return parseFloat(value.trim());\n});\n\nmsg.payload = values[0];\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 670,
+        "y": 1720,
+        "wires": [
+            [
+                "e28f7e3b7abc9226",
+                "ba4f3e61063977d6"
+            ]
+        ]
+    },
+    {
+        "id": "73bf104fcf72e698",
+        "type": "function",
+        "z": "4a9c9cd6ac73276e",
+        "name": "Extract Humid",
+        "func": "var input = msg.payload;\n\ninput = input.trim();\n\nvar values = input.split(',');\n\nvalues = values.map(function (value){\n    return parseFloat(value.trim());\n});\n\nmsg.payload = values[1];\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 700,
+        "y": 1860,
+        "wires": [
+            [
+                "c210d4e8c438a195",
+                "dbc6acafac298149"
+            ]
+        ]
+    },
+    {
+        "id": "3ba9981a1af5d99d",
+        "type": "function",
+        "z": "4a9c9cd6ac73276e",
+        "name": "Add Timestamp",
+        "func": "var timestamp = new Date().toISOString();\nvar value = msg.payload;\n\n\nmsg.payload = timestamp + \", \" + value;\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 700,
+        "y": 2160,
+        "wires": [
+            [
+                "1fc8ea5b8462aeef"
+            ]
+        ]
+    },
+    {
+        "id": "1fc8ea5b8462aeef",
+        "type": "file",
+        "z": "4a9c9cd6ac73276e",
+        "name": "",
+        "filename": "C:\\Users\\Exuaaq-Dev\\Documents\\Data\\datalog.csv",
+        "filenameType": "str",
+        "appendNewline": true,
+        "createDir": false,
+        "overwriteFile": "false",
+        "encoding": "none",
+        "x": 1050,
+        "y": 2160,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "4c16122cbe0c667b",
+        "type": "global-config",
+        "env": [],
+        "modules": {
+            "node-red-dashboard": "3.6.6"
+        }
+    }
+]
