@@ -6,7 +6,7 @@ An IoT-based monitoring and control system built using **ESP32**, **MQTT**, **No
 
 This project demonstrates the implementation of a complete IoT solution capable of collecting environmental data, transmitting it through MQTT, visualizing it on a web dashboard, and remotely controlling connected devices.
 
-The system continuously monitors temperature and humidity using a DHT22 sensor while allowing users to remotely control a servo motor and LED indicator through a Node-RED dashboard. Sensor readings are timestamped and stored for future analysis. :contentReference[oaicite:0]{index=0}
+The system continuously monitors temperature and humidity using a DHT22 sensor while allowing users to remotely control a servo motor and LED indicator through a Node-RED dashboard. Sensor readings are timestamped and stored for future analysis.
 
 ---
 
