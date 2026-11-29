@@ -69,7 +69,7 @@ After startup the firmware connects to Wi-Fi and the MQTT broker, then loops: it
 
 ## Node-RED Flow
 
-The flow in [`flows.json`](flows.json) subscribes to `tempdata`, splits the payload into temperature and humidity for the gauges and charts, adds an ISO timestamp for the CSV log, and publishes the switch and slider values to `lights` and `servo`.
+The flow in [`node-red/flows.json`](node-red/flows.json) subscribes to `tempdata`, splits the payload into temperature and humidity for the gauges and charts, adds an ISO timestamp for the CSV log, and publishes the switch and slider values to `lights` and `servo`.
 
 ![Node-RED flow](images/node-red-flow.png)
 
@@ -84,10 +84,12 @@ The flow in [`flows.json`](flows.json) subscribes to `tempdata`, splits the payl
 │   ├── platformio.ini
 │   ├── diagram.json     # Wokwi circuit
 │   └── wokwi.toml
-├── flows.json           # Node-RED flow
+├── node-red/
+│   └── flows.json       # Node-RED flow
+├── docs/
+│   └── SEMS.pdf         # Project report (Bosnian)
 ├── images/              # Figures used in this README
 ├── demo.mp4             # Demo video
-├── SEMS.pdf             # Project report (Bosnian)
 └── README.md
 ```
 
@@ -95,7 +97,7 @@ The flow in [`flows.json`](flows.json) subscribes to `tempdata`, splits the payl
 
 **Requirements:** VS Code with the [PlatformIO](https://platformio.org/) and [Wokwi](https://docs.wokwi.com/vscode/getting-started) extensions (Wokwi for VS Code needs a free license), and Node-RED.
 
-1. **Node-RED:** install the dashboard nodes (`npm install node-red-dashboard`, version 3.6.6 was used) and import [`flows.json`](flows.json) via *Menu → Import*.
+1. **Node-RED:** install the dashboard nodes (`npm install node-red-dashboard`, version 3.6.6 was used) and import [`node-red/flows.json`](node-red/flows.json) via *Menu → Import*.
 2. **CSV path:** the *file* node writes to `C:\Users\Exuaaq-Dev\Documents\Data\datalog.csv`. Change it to a path that exists on your machine, then deploy.
 3. **Firmware:** open the `firmware/` folder in VS Code and build it (`pio run`). The libraries are installed automatically from `platformio.ini`.
 4. **Simulation:** press `F1` and run **Wokwi: Start Simulator**. The ESP32 connects through the simulator's `Wokwi-GUEST` network and then to `broker.hivemq.com`. `wokwi.toml` uses Windows-style paths; on Linux or macOS change the backslashes to forward slashes.
@@ -104,7 +106,7 @@ The flow in [`flows.json`](flows.json) subscribes to `tempdata`, splits the payl
 ## Demo and Documentation
 
 - Demo video: [`demo.mp4`](demo.mp4)
-- Project report (in Bosnian): [`SEMS.pdf`](SEMS.pdf)
+- Project report (in Bosnian): [`docs/SEMS.pdf`](docs/SEMS.pdf)
 
 ## Limitations
 
