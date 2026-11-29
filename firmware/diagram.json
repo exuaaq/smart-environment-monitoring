@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "author": "Eldar Alić",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "board-esp32-devkit-c-v4", "id": "esp", "top": -67.2, "left": 52.84, "attrs": {} },
+    { "type": "wokwi-dht22", "id": "dht1", "top": -9.3, "left": -82.2, "attrs": {} },
+    { "type": "wokwi-servo", "id": "servo1", "top": -88.4, "left": 201.6, "attrs": {} },
+    { "type": "wokwi-led", "id": "led1", "top": 25.2, "left": 243.8, "attrs": { "color": "red" } },
+    {
+      "type": "wokwi-resistor",
+      "id": "r1",
+      "top": 100.8,
+      "left": 239.45,
+      "rotate": 90,
+      "attrs": { "value": "1000" }
+    }
+  ],
+  "connections": [
+    [ "esp:TX", "$serialMonitor:RX", "", [] ],
+    [ "esp:RX", "$serialMonitor:TX", "", [] ],
+    [ "dht1:GND", "esp:GND.1", "black", [ "v19.2", "h57.6", "v-38.4" ] ],
+    [ "servo1:GND", "esp:GND.2", "black", [ "h-19.2", "v-38.4" ] ],
+    [ "servo1:V+", "esp:3V3", "red", [ "h-19.2", "v-86.3", "h-144", "v38.4", "v38.4" ] ],
+    [ "led1:C", "esp:GND.2", "black", [ "v0", "h-86", "v-115.2" ] ],
+    [ "r1:2", "esp:16", "green", [ "h-67.2", "v-68.4" ] ],
+    [ "servo1:PWM", "esp:18", "green", [ "h-9.6", "v57.8" ] ],
+    [ "led1:A", "r1:1", "green", [ "v0" ] ],
+    [ "dht1:VCC", "esp:5V", "red", [ "v38.4", "h105.6", "v-9.6" ] ],
+    [ "dht1:SDA", "esp:13", "green", [ "v28.8", "h86.5", "v-38.4" ] ]
+  ],
+  "dependencies": {}
+}
